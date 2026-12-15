@@ -5,3 +5,5 @@ bzl_library(
     srcs = ["codesign.bzl"],
     visibility = ["//visibility:public"],
 )
+
+exports_files(["Cargo.lock", "Cargo.toml"])
